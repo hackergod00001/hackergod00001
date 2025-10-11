@@ -18,7 +18,6 @@ def greet():
 
 ### Want to know more...
 - :large_blue_circle: [My website/portfolio](https://upmanyujha.com)
-- :email: masterupmanyu001@gmail.com
 
 #### Profile Visits
 <br>
