@@ -2,7 +2,7 @@
 
 <p align="center"><img width="600px" height="auto" src="https://user-images.githubusercontent.com/54675828/152279421-6ce519ae-3243-40ba-bf73-5e64be59a2c4.png" height="175px"/></p>
 
-<h3 align="center">I'm Upmanyu Jha Penetration Tester, Bug Bounty Hunter, Developer and Content Creator on <a href="https://youtube.com/@upmanyujha"  target="blank">Youtube</a>. I am a person who loves to explore, automate, break, learn, and hack all things!</h3>
+<h3 align="center">I'm Upmanyu Jha Machine Learning, Engineer by Day and Bug Bounty Hunter by Night. I am a person who loves to explore, automate, break, learn, and hack all things to make magin to achive a model which can surpass the future and become the one of its kind!</h3>
 
 
 :mailbox: Reach me out!
