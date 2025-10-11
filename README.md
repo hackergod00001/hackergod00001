@@ -7,7 +7,7 @@
 
 :mailbox: Reach me out!
 
-[![Twitter Badge](https://img.shields.io/badge/-@hackergod00001-1ca0f1?style=flat&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://twitter.com/hackergod00001)](https://twitter.com/hackergod00001) [![Mail Badge](https://img.shields.io/badge/-UPMANYUJHA-e74c3c?style=flat&labelColor=e74c3c&logo=youtube&logoColor=white)](https://youtube.com/@upmanyujha) [![Linkedin Badge](https://img.shields.io/badge/-upmanyujha-0e76a8?style=flat&labelColor=0e76a8&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/upmanyujha/) [![Mail Badge](https://img.shields.io/badge/-Mail:UJ-c0392b?style=flat&labelColor=c0392b&logo=gmail&logoColor=white)](mailto:masterupmanyu001@gmail.com)
+[![Linkedin Badge](https://img.shields.io/badge/-upmanyujha-0e76a8?style=flat&labelColor=0e76a8&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/upmanyujha/) [![Twitter Badge](https://img.shields.io/badge/-@hackergod00001-1ca0f1?style=flat&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://twitter.com/hackergod00001)](https://twitter.com/hackergod00001) [![Mail Badge](https://img.shields.io/badge/-UPMANYUJHA-e74c3c?style=flat&labelColor=e74c3c&logo=youtube&logoColor=white)](https://youtube.com/@upmanyujha)
 
 ```python3
 import os
