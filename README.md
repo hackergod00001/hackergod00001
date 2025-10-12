@@ -91,7 +91,7 @@ Proceed at your own risk.
 
 | Contact | Portfolio | Socials | Youtube | Blog
 | :--- | :--- | :--- | :--- | :--- |
-| [![Linkedin Badge](https://img.shields.io/badge/-upmanyujha-0e76a8?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/upmanyujha/) | :large_blue_circle: [My website/portfolio](https://upmanyujha.com) (WIP) | [![Twitter Badge](https://img.shields.io/badge/-@hackergod00001-1ca0f1?style=flat&logo=twitter&logoColor=white)](https://twitter.com/hackergod00001) | [![Mail Badge](https://img.shields.io/badge/-UPMANYUJHA-e74c3c?style=flat&labelColor=e74c3c&logo=youtube&logoColor=white)](https://youtube.com/@upmanyujha) | [![Blog Badge](https://img.shields.io/badge/-hackergod00001-000000?style=flat&labelColor=000000&logo=Medium&logoColor=white)]([https://youtube.com/@upmanyujha](https://medium.com/@hackergod00001))|
+| [![Linkedin Badge](https://img.shields.io/badge/-upmanyujha-0e76a8?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/upmanyujha/) | :large_blue_circle: [My website/portfolio](https://upmanyujha.com) (WIP) | [![Twitter Badge](https://img.shields.io/badge/-@hackergod00001-1ca0f1?style=flat&logo=twitter&logoColor=white)](https://twitter.com/hackergod00001) | [![Mail Badge](https://img.shields.io/badge/-UPMANYUJHA-e74c3c?style=flat&labelColor=e74c3c&logo=youtube&logoColor=white)](https://youtube.com/@upmanyujha) | [![Blog Badge](https://img.shields.io/badge/-hackergod00001-000000?style=flat&labelColor=000000&logo=Medium&logoColor=white)](https://medium.com/@hackergod00001)|
 
 ---
 
