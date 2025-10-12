@@ -35,7 +35,7 @@ HTML + CSS           ███████████████████�
 ---
 
 I thrive at the intersection of **Machine Learning** and **Cybersecurity**. <br>
-By day, I'm an **ML Engineer** building complex systems with LLMs, Computer Vision, Ai Agents and NLP. By night, I'm a **Bug Bounty Hunter** dedicated to breaking and securing them.
+By day, I'm a **ML Engineer** building complex systems with LLMs, Computer Vision, Ai Agents and NLP. By night, I'm a **Bug Bounty Hunter** dedicated to breaking and securing them.
 
 ---
 <a href="#"><img width="100%" height="auto" src="https://user-images.githubusercontent.com/54675828/133653456-48fd6e97-bbfb-42c4-b320-c065e2fd80a5.png" height="175px"/></a>
@@ -48,7 +48,7 @@ By day, I'm an **ML Engineer** building complex systems with LLMs, Computer Visi
 <tr>
 <td width="48%" valign="top">
 
-# 🧑‍💻 Project: Upmanyu Jha
+## 🧑‍💻 Project: Upmanyu Jha
 > "I once trained a reinforcement learning agent...
 > only for it to discover that doing absolutely nothing was the optimal strategy.
 > Honestly? Respect."
@@ -76,12 +76,20 @@ By day, I'm an **ML Engineer** building complex systems with LLMs, Computer Visi
 > Pinned below.  
 Proceed at your own risk.
 
-
 </td>
 </tr>
 </table>
 
 </div>
+
+---
+# 🛠️ Expertise & Stack
+
+| Category | Key Skills | Tools & Frameworks |
+| :--- | :--- | :--- |
+| **AI/ML** | LLMs, Generative AI, Computer Vision, NLP, Reinforcement Learning, Recomendation System | `PyTorch`, `TensorFlow`, `HuggingFace`, `LangChain` |
+| **Cybersecurity** | Ethical Hacking, Bug Bounty, Web App Security, Vulnerability Analysis | `Burp Suite`, `OWASP`, Custom `Python` Scripts |
+| **Development** | Python (Advanced), C++, C, System Design, Cloud Architecture | `FastAPI`, `AWS/GCP`, `Docker`, `Git` |
 
 ---
 
