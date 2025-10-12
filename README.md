@@ -1,4 +1,4 @@
-# Hi I'm Upmanyu Jha (hackergod00001) <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="28px" alt="Hi, UJ is here">
+# Hi <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="28px" alt="Hi, UJ is here">
 
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1200&center=true&vCenter=true&width=600&lines=Initializing+Secure+Connection...;Decrypting+Classified+File...;Subject%3A+Upmanyu+Jha;Status%3A+Machine+Learning+Engineer;Skills%3A+LLMs%2C+Computer+Vision%2C+NLP%2C+Bug+Bounty;Warning%3A+May+Discuss+Vulnerabilities+over+Coffee" alt="Typing SVG" />
