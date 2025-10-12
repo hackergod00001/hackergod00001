@@ -16,7 +16,7 @@ def greet():
 ```
 <br>
 
-:🛠️: Skills
+:🛠️: My Skills
 
 <!--START_SECTION:waka-->
 ```text
@@ -82,14 +82,6 @@ Proceed at your own risk.
 
 </div>
 
----
-# 🛠️ Expertise & Stack
-
-| Category | Key Skills | Tools & Frameworks |
-| :--- | :--- | :--- |
-| **AI/ML** | LLMs, Generative AI, Computer Vision, NLP, Reinforcement Learning, Recomendation System | `PyTorch`, `TensorFlow`, `HuggingFace`, `LangChain` |
-| **Cybersecurity** | Ethical Hacking, Bug Bounty, Web App Security, Vulnerability Analysis | `Burp Suite`, `OWASP`, Custom `Python` Scripts |
-| **Development** | Python (Advanced), C++, C, System Design, Cloud Architecture | `FastAPI`, `AWS/GCP`, `Docker`, `Git` |
 
 ---
 
