@@ -4,15 +4,9 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1200&center=true&vCenter=true&width=600&lines=Initializing+Secure+Connection...;Decrypting+Classified+File...;Subject%3A+Upmanyu+Jha;Status%3A+Machine+Learning+Engineer;Skills%3A+LLMs%2C+Computer+Vision%2C+NLP%2C+Bug+Bounty;Warning%3A+May+Discuss+Vulnerabilities+over+Coffee" alt="Typing SVG" />
 </p>
 
-<h3 align="center">I Love working as a Machine Learning Engineer by Day and a Bug Bounty Hunter by Night.</h3>
 <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/54675828/152279421-6ce519ae-3243-40ba-bf73-5e64be59a2c4.png" height=auto>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=hackergod00001&label=Profile%20views&color=0e75b6&style=flat" alt="hackergod00001" /> </p>
-
-:large_blue_circle: [My website/portfolio](https://upmanyujha.com)
-
-:mailbox: Reach me out!
-[![Linkedin Badge](https://img.shields.io/badge/-upmanyujha-0e76a8?style=flat&labelColor=0e76a8&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/upmanyujha/) [![Twitter Badge](https://img.shields.io/badge/-@hackergod00001-1ca0f1?style=flat&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://twitter.com/hackergod00001)](https://twitter.com/hackergod00001) [![Mail Badge](https://img.shields.io/badge/-UPMANYUJHA-e74c3c?style=flat&labelColor=e74c3c&logo=youtube&logoColor=white)](https://youtube.com/@upmanyujha)
 
 ```python3
 import os
@@ -40,6 +34,14 @@ HTML + CSS           ███████████████████�
 
 ---
 
+I thrive at the intersection of **Machine Learning** and **Cybersecurity**. <br>
+By day, I'm an **ML Engineer** building complex systems with LLMs, Computer Vision, Ai Agents and NLP. By night, I'm a **Bug Bounty Hunter** dedicated to breaking and securing them.
+
+---
+<a href="#"><img width="100%" height="auto" src="https://user-images.githubusercontent.com/54675828/133653456-48fd6e97-bbfb-42c4-b320-c065e2fd80a5.png" height="175px"/></a>
+---
+---
+
 <div align="center">
 
 <table>
@@ -47,9 +49,8 @@ HTML + CSS           ███████████████████�
 <td width="48%" valign="top">
 
 # 🧑‍💻 Project: Upmanyu Jha
-
-> "I once trained a reinforcement learning agent...  
-> only for it to discover that doing absolutely nothing was the optimal strategy.  
+> "I once trained a reinforcement learning agent...
+> only for it to discover that doing absolutely nothing was the optimal strategy.
 > Honestly? Respect."
 
 ## 🧠 Partition
@@ -84,21 +85,24 @@ Proceed at your own risk.
 
 ---
 
+## 🔗 Connect & Case Files
 
-<a href="#"><img width="100%" height="auto" src="https://user-images.githubusercontent.com/54675828/133653456-48fd6e97-bbfb-42c4-b320-c065e2fd80a5.png" height="175px"/></a>
+**Reach out!** I'm always open to discussing new AI/security challenges.
 
-<br>
+| Contact | Portfolio | Socials | Youtube | Blog
+| :--- | :--- | :--- | :--- | :--- |
+| [![Linkedin Badge](https://img.shields.io/badge/-upmanyujha-0e76a8?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/upmanyujha/) | :large_blue_circle: [My website/portfolio](https://upmanyujha.com) (WIP) | [![Twitter Badge](https://img.shields.io/badge/-@hackergod00001-1ca0f1?style=flat&logo=twitter&logoColor=white)](https://twitter.com/hackergod00001) | [![Mail Badge](https://img.shields.io/badge/-UPMANYUJHA-e74c3c?style=flat&labelColor=e74c3c&logo=youtube&logoColor=white)](https://youtube.com/@upmanyujha) | [![Blog Badge](https://img.shields.io/badge/-hackergod00001-000000?style=flat&labelColor=000000&logo=Medium&logoColor=white)]([https://youtube.com/@upmanyujha](https://medium.com/@hackergod00001))|
 
-<p align="center"> 
-<em>
-"The probability of a possibility can be anything from zero to one. But the possibility of a probability is itself the probability of a possibility."
-</em>
-</p>
+---
 
-### Github Stats
+<h3 align="Left">📈 GitHub Activity</h3>
+
 ![hackergod00001's GitHub stats](https://github-readme-stats.vercel.app/api?username=hackergod00001&show_icons=true&count_private=true&theme=merko&hide=contribs&stroke=0000,prs)
 ![hackergod00001's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hackergod00001&langs_count=8&count_private=true&layout=compact&theme=merko&stroke=0000&hide_border=true)
 <br/>
 
-<b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
-<br/>
+<p align="Center">
+  <small>
+    <b>Note:</b> Top languages is a metric of the languages my <b>public</b> code consists of and doesn't fully reflect overall experience or skill level.
+  </small>
+</p>
