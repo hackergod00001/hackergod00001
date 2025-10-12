@@ -34,7 +34,7 @@ HTML + CSS           ███████████████████�
 
 ---
 
-I thrive at the intersection of **Machine Learning** and **Cybersecurity**. <br>
+I thrive at the intersection of **Machine Learning** & **Cybersecurity**.<br>
 By day, I'm a **ML Engineer** building complex systems with LLMs, Computer Vision, Ai Agents and NLP. By night, I'm a **Bug Bounty Hunter** dedicated to breaking and securing them.
 
 ---
