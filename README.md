@@ -13,49 +13,52 @@
   </a>
 </p>
 
+<a href="https://www.upmanyujha.com/about/#scan"><img align="right" width="300" src="assets/scan.gif" alt="Upmanyu Jha as a dot portrait: an ember scan line, a depth contour map, hacker glyph rows and Garba rings"></a>
+
 **Senior AI/ML Engineer and Forward Deployed Engineer at Quantiphi, Mumbai.**<br>
-I build AI agents for banks, insurers and life-sciences teams, then try to break them before attackers do.
+I build AI agents for banks, insurers and life-sciences teams.
+
+**Scan.** One person.<br>
+**Engineer.** From ML intern to Senior FDE and pod lead.<br>
+**Hacker.** Bug bounty hunter who breaks things before attackers do.<br>
+**Creative.** Garba every Navratri, a sketchbook, the places I've travelled, and the content I create.
 
 [upmanyujha.com](https://www.upmanyujha.com) · [LinkedIn](https://www.linkedin.com/in/upmanyujha) · [Email](mailto:jhaupmanyu1@gmail.com) · [X](https://x.com/hackergod00001) · [YouTube](https://www.youtube.com/@upmanyujha)
+
+---
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Project: Upmanyu Jha
+## 🧑‍💻 Project: Upmanyu Jha
 
-> I once trained a reinforcement learning agent, only for it to discover that doing absolutely nothing was the optimal strategy.
->
-> Honestly? Respect.
+> By day, I teach agents not to move money without a human saying yes.<br>
+> By night, I hunt for the apps that forgot to.
 
-</td>
-<td width="50%" valign="top">
-
-### Weapons
-
-- `LangGraph` regret chaining, now with cycles
-- `Google ADK` agents talking to agents
-- `MCP` USB-C for agents, and a new attack surface
-- `PyTorch` confused neurons
-- `Transformers` attention please
-- `GCP / AWS` cloud-based regrets
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Partition
+## 🧠 Partition
 
 - AI/ML engineer confusing himself and others
 - Optimizing agents to master existential dread
-- Bug bounty hunter on HackerOne, Bugcrowd and Intigriti
+- Bug bounty hunter on HackerOne, Bugcrowd and Intigriti, always finding ways to break things
 - Google Cloud certified architect and ML engineer, Claude certified developer
+- Reality bender. Overthinker. Troublemaker.
 
 </td>
 <td width="50%" valign="top">
 
-### Case files
+## 🛠️ Weapons
+
+- `Python` — indentation PTSD
+- `PyTorch/TensorFlow` — confused neurons
+- `Transformers` — attention please
+- `LangChain` — regret chaining
+- `LangGraph` — regret chaining, now with cycles
+- `MCP` — USB-C for agents, and a new attack surface
+- `FastAPI` — blink-and-deploy
+- `AWS/GCP` — cloud-based regrets
+
+## 📂 Case files
 
 **$50K+** saved per label · [localization agent](https://www.upmanyujha.com/work/regulated-localization-agent/)<br>
 **58.5%** lower inference cost · [agent FinOps](https://www.upmanyujha.com/work/agentic-observability-finops/)<br>
@@ -67,6 +70,8 @@ Proceed at your own risk.
 </td>
 </tr>
 </table>
+
+---
 
 ## Builds
 
