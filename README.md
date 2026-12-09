@@ -18,7 +18,7 @@
 **Senior AI/ML Engineer and Forward Deployed Engineer at Quantiphi, Mumbai.**<br>
 I build AI agents for banks, insurers and life-sciences teams.
 
-**Scan.** One person.<br>
+**Scan.** Upmanyu Jha<br>
 **Engineer.** From ML intern to Senior FDE and pod lead.<br>
 **Hacker.** Bug bounty hunter who breaks things before attackers do.<br>
 **Creative.** Garba every Navratri, a sketchbook, the places I've travelled, and the content I create.
