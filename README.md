@@ -16,7 +16,7 @@
 <a href="https://www.upmanyujha.com/about/#scan"><img align="right" width="300" src="assets/scan.gif" alt="Upmanyu Jha as a dot portrait: an ember scan line, a depth contour map, hacker glyph rows and Garba rings"></a>
 
 **Senior AI/ML Engineer and Forward Deployed Engineer at Quantiphi, Mumbai.**<br>
-I build AI agents for banks, insurers and life-sciences teams.
+I build AI agents for bfsi and life-sciences teams.
 
 **Scan.** Upmanyu Jha<br>
 **Engineer.** From ML intern to Senior FDE and pod lead.<br>
