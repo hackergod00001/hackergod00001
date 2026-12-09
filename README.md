@@ -23,7 +23,7 @@ I build AI agents and playbooks for bfsi and life-sciences teams.
 **Hacker.** Bug bounty hunter who breaks things before attackers do.<br>
 **Creative.** Garba every Navratri, a sketchbook, the places I've travelled, and the content I create.
 
-[upmanyujha.com](https://www.upmanyujha.com) · [LinkedIn](https://www.linkedin.com/in/upmanyujha) · [Email](mailto:jhaupmanyu1@gmail.com) · [X](https://x.com/hackergod00001) · [YouTube](https://www.youtube.com/@upmanyujha)
+[upmanyujha.com](https://www.upmanyujha.com) · [LinkedIn](https://www.linkedin.com/in/upmanyujha) · [X](https://x.com/hackergod00001) · [YouTube](https://www.youtube.com/@upmanyujha)
 
 ---
 
